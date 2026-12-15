@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "hello-iphone",
+    "name": "Hello iPhone",
     "slug": "hello-iphone",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,6 +19,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ab2b7c94-4d33-496f-9776-483c4744a476"
+      }
+    },
+    "owner": "fabioalcantara",
+    "updates": {
+      "url": "https://u.expo.dev/ab2b7c94-4d33-496f-9776-483c4744a476"
+    },
+    "runtimeVersion": "exposdk:58.0.0"
   }
 }
